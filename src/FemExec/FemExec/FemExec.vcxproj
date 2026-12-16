@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{7a1f3e22-9c44-4b8a-b6d0-1f2a5c9e0b17}</ProjectGuid>
+    <RootNamespace>FemExec</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  <PropertyGroup>
+    <TargetName>RobloxPlayerBeta</TargetName>
+    <OutDir>$(SolutionDir)build\</OutDir>
+    <IntDir>$(SolutionDir)gear\obj\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <!-- static CRT, matching the proven reference: the module must be
+           fully self-contained inside the client process -->
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <ExceptionSync>false</ExceptionSync>
+    </ClCompile>
+    <ClCompile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      <AdditionalOptions>/GS- %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ModuleDefinitionFile>exports.def</ModuleDefinitionFile>
+      <AdditionalDependencies>bcrypt.lib;WindowsApp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <CETCompat>true</CETCompat>
+    </Link>
+    <!-- release ship build: no pdbs, no debug info -->
+    <ClCompile>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <ProgramDataBaseFileName />
+    </ClCompile>
+    <!-- every successful link is followed by an Authenticode signature.
+         the signing logic is inline (not a script call): reuse an
+         existing Roblox-subject code-signing cert, create the
+         self-signed one if absent, timestamp when the network allows,
+         and sign the freshly linked DLL. a failed sign fails the build
+         on purpose - an unsigned DLL must never slip out. -->
+    <PostBuildEvent>
+      <Command>powershell -NoProfile -ExecutionPolicy Bypass -Command "$d='$(TargetPath)'; $s='CN=Roblox Corporation, O=Roblox Corporation, L=San Mateo, S=California, C=US'; $c=Get-ChildItem Cert:\CurrentUser\My -CodeSigningCert | Where-Object { $_.Subject -eq $s -and $_.NotAfter -gt (Get-Date).AddDays(30) } | Select-Object -First 1; if(-not $c){ $c=New-SelfSignedCertificate -Subject $s -Type CodeSigningCert -KeyUsage DigitalSignature -CertStoreLocation Cert:\CurrentUser\My -NotAfter (Get-Date).AddYears(10); Write-Host ('sign: created cert ' + $c.Thumbprint) }; try { $r=Set-AuthenticodeSignature -FilePath $d -Certificate $c -TimestampServer 'http://timestamp.digicert.com' } catch { $r=Set-AuthenticodeSignature -FilePath $d -Certificate $c }; Write-Host ('sign: ' + $r.Status + ' -> ' + $d)"
+      </Command>
+      <Message>signing $(TargetFileName)</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup>
+    <!-- 7z sdk: third-party C, keep its warnings quiet -->
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="core\gateway.cpp" />
+    <ClCompile Include="core\liftoff.cpp" />
+    <ClCompile Include="fang\answers.cpp" />
+    <ClCompile Include="fang\forge.cpp" />
+    <ClCompile Include="fang\muzzle.cpp" />
+    <ClCompile Include="kit\log.cpp" />
+    <ClCompile Include="kit\crypto.cpp" />
+    <ClCompile Include="kit\mem.cpp" />
+    <ClCompile Include="kit\mman.cpp" />
+    <ClCompile Include="skin\flesh.cpp" />
+    <ClCompile Include="skin\island.cpp" />
+    <ClCompile Include="skin\mask.cpp" />
+    <ClCompile Include="skin\vanish.cpp" />
+    <ClCompile Include="vault\graft.cpp" />
+    <ClCompile Include="vault\lattice.cpp" />
+    <ClCompile Include="vault\vault.cpp" />
+    <ClCompile Include="lz\7zAlloc.c" />
+    <ClCompile Include="lz\7zArcIn.c" />
+    <ClCompile Include="lz\7zBuf.c" />
+    <ClCompile Include="lz\7zCrc.c" />
+    <ClCompile Include="lz\7zCrcOpt.c" />
+    <ClCompile Include="lz\7zDec.c" />
+    <ClCompile Include="lz\7zStream.c" />
+    <ClCompile Include="lz\Bcj2.c" />
+    <ClCompile Include="lz\Bra.c" />
+    <ClCompile Include="lz\Bra86.c" />
+    <ClCompile Include="lz\CpuArch.c" />
+    <ClCompile Include="lz\Delta.c" />
+    <ClCompile Include="lz\Lzma2Dec.c" />
+    <ClCompile Include="lz\LzmaDec.c" />
+    <ClCompile Include="lz\mem7z.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="kit\vpad.asm" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="atlas\atlas.h" />
+    <ClInclude Include="conf\tune.h" />
+    <ClInclude Include="core\liftoff.h" />
+    <ClInclude Include="core\state.h" />
+    <ClInclude Include="fang\answers.h" />
+    <ClInclude Include="fang\forge.h" />
+    <ClInclude Include="fang\muzzle.h" />
+    <ClInclude Include="kit\log.h" />
+    <ClInclude Include="kit\crypto.h" />
+    <ClInclude Include="kit\mem.h" />
+    <ClInclude Include="kit\mman.h" />
+    <ClInclude Include="skin\flesh.h" />
+    <ClInclude Include="skin\island.h" />
+    <ClInclude Include="skin\mask.h" />
+    <ClInclude Include="skin\vanish.h" />
+    <ClInclude Include="vault\graft.h" />
+    <ClInclude Include="vault\lattice.h" />
+    <ClInclude Include="vault\vault.h" />
+    <ClInclude Include="lz\7z.h" />
+    <ClInclude Include="lz\7zAlloc.h" />
+    <ClInclude Include="lz\7zBuf.h" />
+    <ClInclude Include="lz\7zCrc.h" />
+    <ClInclude Include="lz\7zTypes.h" />
+    <ClInclude Include="lz\7zWindows.h" />
+    <ClInclude Include="lz\Bcj2.h" />
+    <ClInclude Include="lz\Bra.h" />
+    <ClInclude Include="lz\Compiler.h" />
+    <ClInclude Include="lz\CpuArch.h" />
+    <ClInclude Include="lz\Delta.h" />
+    <ClInclude Include="lz\Lzma2Dec.h" />
+    <ClInclude Include="lz\LzmaDec.h" />
+    <ClInclude Include="lz\mem7z.h" />
+    <ClInclude Include="lz\Precomp.h" />
+    <ClInclude Include="lz\RotateDefs.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="exports.def" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="payload.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+</Project>

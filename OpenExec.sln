@@ -1,0 +1,33 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Emulator", "FemExec\FemExec\FemExec.vcxproj", "{7A1F3E22-9C44-4B8A-B6D0-1F2A5C9E0B17}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Module", "MistModule-main\module\module.vcxproj", "{ED5A1B73-E1CC-4916-A73C-8CBDE0DCABFC}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Launcher", "launcher\launcher.vcxproj", "{A4E2D1C0-8B5F-4F3A-B7C9-2D6E0F1A3B58}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Forage", "FemExec\tools\forage\forage.vcxproj", "{3D9C1F84-2B17-4E6A-9D35-8C0F7B2E4A91}"
+EndProject
+
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A1F3E22-9C44-4B8A-B6D0-1F2A5C9E0B17}.Release|x64.ActiveCfg = Release|x64
+		{7A1F3E22-9C44-4B8A-B6D0-1F2A5C9E0B17}.Release|x64.Build.0 = Release|x64
+		{ED5A1B73-E1CC-4916-A73C-8CBDE0DCABFC}.Release|x64.ActiveCfg = Release|x64
+		{ED5A1B73-E1CC-4916-A73C-8CBDE0DCABFC}.Release|x64.Build.0 = Release|x64
+		{A4E2D1C0-8B5F-4F3A-B7C9-2D6E0F1A3B58}.Release|x64.ActiveCfg = Release|x64
+		{A4E2D1C0-8B5F-4F3A-B7C9-2D6E0F1A3B58}.Release|x64.Build.0 = Release|x64
+		{3D9C1F84-2B17-4E6A-9D35-8C0F7B2E4A91}.Release|x64.ActiveCfg = Release|x64
+		{3D9C1F84-2B17-4E6A-9D35-8C0F7B2E4A91}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

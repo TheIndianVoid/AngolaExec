@@ -1,0 +1,45 @@
+// atlas.h offsets for version-70bb79661b974de9
+// source: resolved via IDA pattern-match on decrypted dump
+
+// --- PE geometry -------------------------------------------------------
+kImageSize    = 0x0A087000  (was 0x094D4000)
+kEpOrig       = 0x0A07C004  (was 0x094D2004)  // tempest + 4
+kEpNew        = 0x063C8AFC  (was 0x05F0D98C)  // via EP thunk E9 jmp
+kRuntime      = 0x09B66000  (was 0x08FCE000)  // exception dir
+kRtCount      = 0x000424C8  (was 0x00040F97)  // 271624 entries
+kTextRva      = 0x00001000  (unchanged)
+kTextSize     = 0x06807000  (was 0x0657C000)
+
+// --- muzzle sites ------------------------------------------------------
+kLua          = 0x01FACF40  (was 0x01EE7CE0)  // struct offset 0x1668 (was 0x1608)
+kPng          = 0x04D67D52  (was 0x04AF50F2)
+kIdJson       = 0x034D53F0  (was 0x033DB280)
+kScanner      = 0x053C4490  (was 0x0511FC70)  // yara scan entry
+kTattletale   = 0x035CD050  (was 0x034D1B80)
+
+// --- QoS mem status (near kScanner) -----------------------------------
+kQosMemStatus       = 0x053BC6C0  (was 0x05117C80)
+kQosMemStatusDetail = 0x053BC910  (was 0x05117ED0)
+
+// --- tray watchdog -----------------------------------------------------
+kTraySpawn    = 0x007DDA82  (was 0x007B7C42)
+kTrayClose    = 0x007A0FB8  (was 0x0077AE28)
+
+// --- section boundaries -----------------------------------------------
+kTempestImg   = 0x0A07C000  (was 0x094D2000)
+kByfronImg    = 0x0A07D000  (was 0x094D3000)
+kXbldImg      = 0x09EA6000  (was 0x092FE000)
+
+// --- detection termination kill ---------------------------------------
+kDtcCheck0    = 0x053C5EE0  (was 0x051216E0)
+
+// --- TLS directory ----------------------------------------------------
+TLS dir RVA   = 0x079C2180  (was 0x07710D00)
+
+// --- NEEDS FURTHER RESOLUTION -----------------------------------------
+// kMux, kProxy        -- data slots (xref analysis)
+// kTls[4]             -- runtime-stamped callback table
+// kQosSizeCall, kQosFetchCall, kQosStubSize, kQosStubFetch  -- fault scanning
+// kSvc[18]            -- fault service table
+// kDtcReport (sub_5136970), kDtcEventRpt (sub_5122E40)
+// kHyperionInit, kHyperionStart, kHookWake, kUnarmedRep, kKill1, kKill2, kYaraCoreCall  -- intel sites

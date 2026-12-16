@@ -1,0 +1,35 @@
+{
+    "version":  "1.0.0",
+    "files":  [
+                  {
+                      "name":  "AngolaExec.exe",
+                      "url":  "https://raw.githubusercontent.com/TheIndianVoid/AngolaExec/main/release/AngolaExec.exe",
+                      "sha256":  "86FBDB53BBAFC852B46815B72CB038E5D51E3016CD030E57C71FA76AE88FA14B"
+                  },
+                  {
+                      "name":  "AngolaExec.dll",
+                      "url":  "https://raw.githubusercontent.com/TheIndianVoid/AngolaExec/main/release/AngolaExec.dll",
+                      "sha256":  "67B9B989441FB0C998C630E38794148D635A3A6480C06FD230DD24166468F690"
+                  },
+                  {
+                      "name":  "Module.dll",
+                      "url":  "https://raw.githubusercontent.com/TheIndianVoid/AngolaExec/main/release/Module.dll",
+                      "sha256":  "B4D152A15E6C4EA9B49D084E8776980121143BE8C83479D548C525C4464BC8FD"
+                  },
+                  {
+                      "name":  "RobloxPlayerBeta.dll",
+                      "url":  "https://raw.githubusercontent.com/TheIndianVoid/AngolaExec/main/release/RobloxPlayerBeta.dll",
+                      "sha256":  "D5BFD43FCD19A26A95C77EC76B6CB755533E0C9F7730A92D333AD3D971F72C98"
+                  },
+                  {
+                      "name":  "launcher.exe",
+                      "url":  "https://raw.githubusercontent.com/TheIndianVoid/AngolaExec/main/release/launcher.exe",
+                      "sha256":  "B9A21B5E733516DABE79CA7459EBA2394F651DB7712866CA042DBD3176AED571"
+                  },
+                  {
+                      "name":  "drawlib.lua",
+                      "url":  "https://raw.githubusercontent.com/TheIndianVoid/AngolaExec/main/release/drawlib.lua",
+                      "sha256":  "B2BF08BA352B94FD69894492FE1CF4111A0E3ADFA28D3274B05ADC03C36130AF"
+                  }
+              ]
+}

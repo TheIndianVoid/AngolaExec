@@ -1,0 +1,1573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{001BB5F8-3A89-5D88-A5AC-65FD81ECB2C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{53CE35C3-BE9F-5568-B839-5AAF4555EBDB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{3475A2E1-9960-5959-85A8-3C3AD119BD73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries">
+      <UniqueIdentifier>{67E99B98-5817-50A6-84ED-5854D9FAE8A1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src">
+      <UniqueIdentifier>{896CF791-9A3C-53A0-B618-70D2B8AA2702}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Communications">
+      <UniqueIdentifier>{CF9DF086-9017-5E0D-B570-A755267F5786}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies">
+      <UniqueIdentifier>{FF5ED4C3-3CAB-56E9-93A7-1AD813FA7F3D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau">
+      <UniqueIdentifier>{F89160E2-018F-550F-BE32-48421C1960F9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Ast">
+      <UniqueIdentifier>{CBB0A04A-296B-5EF5-A004-F3DE8D4B3134}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Ast\src">
+      <UniqueIdentifier>{52A87FA5-7F39-53D5-B60E-B67A7FAC832F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Bytecode">
+      <UniqueIdentifier>{2F06B39F-9956-5140-B7E1-A058FBE80F6C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Bytecode\src">
+      <UniqueIdentifier>{FE52E77C-E691-5DE7-BFCE-55EBDAF51F4D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Common">
+      <UniqueIdentifier>{38D8FFC9-84A1-53AF-A40E-94AE7429D4D6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Common\src">
+      <UniqueIdentifier>{A68A90E7-8A73-52E9-AF45-4FA957662F86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Compiler">
+      <UniqueIdentifier>{E9ACFC56-82A0-5887-B3EE-44C4236D7448}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\Compiler\src">
+      <UniqueIdentifier>{F35EDB4A-398F-50E7-85FC-7D1A4BD7BFCC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\VM">
+      <UniqueIdentifier>{A3CE895E-E68D-5386-B13D-F5EF03EDC993}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\Luau\VM\src">
+      <UniqueIdentifier>{0E74D908-1D18-5698-87BA-4BDDD9BB5D4E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\cpr">
+      <UniqueIdentifier>{D8B9E0D7-503F-56A8-B9C5-3A0CAC5B0800}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\cpr\src">
+      <UniqueIdentifier>{22BBCFA2-A5E8-538C-8C39-E9896D73EBAD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\imgui">
+      <UniqueIdentifier>{D0AA5B70-CB57-5CD4-9444-0BEB7C10C3B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\imgui\addons">
+      <UniqueIdentifier>{514E6D78-C603-519F-B427-1DC75F53235C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\imgui\backends">
+      <UniqueIdentifier>{1039F7C3-6AC4-5795-B906-710FC92C1C22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Dependencies\lz4">
+      <UniqueIdentifier>{2C9E98FF-9DE3-57A7-9B61-EB983D63477A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Logging">
+      <UniqueIdentifier>{28675B4A-37E8-557E-BCF4-7BDFF729C5A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Roblox">
+      <UniqueIdentifier>{1A82F6CE-2456-5F86-B502-D276BC6C0AEB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Roblox\Environment">
+      <UniqueIdentifier>{85C36D1C-5238-5F95-86C5-F17C98C5E114}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Roblox\Execution">
+      <UniqueIdentifier>{AE0752AF-58D4-5AB2-8AF4-0413E44A469E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Roblox\Execution\Yielding">
+      <UniqueIdentifier>{8C7AEE89-C450-5EC1-ADC4-C6781D97089F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Roblox\TaskScheduler">
+      <UniqueIdentifier>{37113F0E-5F38-55E6-9D0D-271C9D2E8880}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src">
+      <UniqueIdentifier>{009B1C4D-742E-5F9C-A3B0-AE76D52C8DBA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Common">
+      <UniqueIdentifier>{CC71D9D6-B373-511C-97B5-C937DB807291}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Communications">
+      <UniqueIdentifier>{CC1953E9-7E5E-58E5-9D3A-05FD59A0ED97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies">
+      <UniqueIdentifier>{2418A787-5837-5285-8463-D661E842FA7F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau">
+      <UniqueIdentifier>{7819CF0B-8149-5CD2-B94A-34940BAAC3EB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Ast">
+      <UniqueIdentifier>{864F2C1E-306F-5DF4-B42D-5169ADF6AD42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Ast\include">
+      <UniqueIdentifier>{99E469B0-37E3-5A67-9177-4E0E995DA7FA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Ast\include\Luau">
+      <UniqueIdentifier>{7BD8AC17-8F5E-536F-8CB0-A9A7306D1D07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Bytecode">
+      <UniqueIdentifier>{9FBC784C-5DB5-518C-A93A-134561930711}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Bytecode\include">
+      <UniqueIdentifier>{D99E0D5F-7E1E-5616-86DF-68CA4A7754E9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Bytecode\include\Luau">
+      <UniqueIdentifier>{A443F934-D1B1-554B-84EF-298FF1E32B03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Bytecode\src">
+      <UniqueIdentifier>{E7FCDCE2-F601-52F3-86CF-6842FCA5ABAE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Common">
+      <UniqueIdentifier>{F185C446-299D-5558-B218-F82D3690AEA2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Common\include">
+      <UniqueIdentifier>{398C5E33-DB67-5938-972E-9A602AC0FF8E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Common\include\Luau">
+      <UniqueIdentifier>{A27AE3C7-4CB7-546A-92D3-AA85C18F205D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Compiler">
+      <UniqueIdentifier>{93594436-45C8-5324-B798-7D6206D13ED9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Compiler\include">
+      <UniqueIdentifier>{80079B81-589C-59B8-B8C9-1A29916A94F7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Compiler\include\Luau">
+      <UniqueIdentifier>{434FC36E-956C-5336-8365-55F1BFFF1B5F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\Compiler\src">
+      <UniqueIdentifier>{25E7FA9E-7D62-5B7F-B810-9B3220B478CD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\VM">
+      <UniqueIdentifier>{248B6FC4-5CA1-5420-86C2-1209B2362152}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\VM\include">
+      <UniqueIdentifier>{C61576F9-8AA2-5578-A780-64C5D99B6B11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\Luau\VM\src">
+      <UniqueIdentifier>{95A123F6-EBEF-51D1-A5FB-1CE5E9ABCFA5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\cpr">
+      <UniqueIdentifier>{C27DFB14-AF79-5A96-8007-32F0C3B51759}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\cpr\include">
+      <UniqueIdentifier>{969F490D-BEB2-5C1F-9DAA-D3EF1E9072F5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\cpr\include\cpr">
+      <UniqueIdentifier>{9CA62F8F-EC7A-5899-9785-5FD05CA51E80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\cryptopp">
+      <UniqueIdentifier>{039968AE-E01C-5D27-BC15-D43311CEE998}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\cryptopp\include">
+      <UniqueIdentifier>{91DB2BCF-3299-5C5B-99D0-3BA7D0638272}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\cryptopp\include\cryptopp">
+      <UniqueIdentifier>{6C868E70-52D7-536D-A019-B20C1A5D1A71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\curl">
+      <UniqueIdentifier>{7910C459-7C58-5830-8CBF-2675681149E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\curl\include">
+      <UniqueIdentifier>{ECC3D7C1-35A2-5DC0-89AF-CF188073601B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\curl\include\curl">
+      <UniqueIdentifier>{21A37132-45DF-5BF2-95AA-6C3E5B484D7A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\imgui">
+      <UniqueIdentifier>{EB368F68-49AF-5ECC-9776-FF5B5BA7289E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\imgui\addons">
+      <UniqueIdentifier>{CDE58BA1-1CA0-5BFD-A10E-A802AC3A39AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\imgui\backends">
+      <UniqueIdentifier>{3D0D7FE8-1A81-53DD-90D3-C30671C8C48E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\lz4">
+      <UniqueIdentifier>{C3133AB5-BCA0-5FC4-817C-ADFFB6C4C934}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\nlohmann">
+      <UniqueIdentifier>{4656DCFD-EDFB-5BF3-8B42-EDE6D78322C2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\zstd">
+      <UniqueIdentifier>{8D9BA736-E6CE-5EB1-A800-936E714FABBB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\zstd\include">
+      <UniqueIdentifier>{3DD4706B-C415-5572-987A-22704FED9D1A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Dependencies\zstd\include\zstd">
+      <UniqueIdentifier>{759F3F0F-4B57-5DCF-B814-9B3D81BD2AA8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Logging">
+      <UniqueIdentifier>{8A921E6E-9D9D-5CD6-8A94-0220DCD240BE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox">
+      <UniqueIdentifier>{D8E07C95-E0D6-5A35-B0E0-AB602EC065F4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\Environment">
+      <UniqueIdentifier>{0E0473C5-6CD7-55C3-BFC8-AFEEC31CC292}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\Environment\Libs">
+      <UniqueIdentifier>{9C3FCB19-33A9-5B9D-BA92-F026DF5171BF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\Execution">
+      <UniqueIdentifier>{12F13157-59D3-592C-96D2-FE682D3949D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\Execution\Yielding">
+      <UniqueIdentifier>{CC4A7D16-7652-5A58-8E40-2C95745CBF64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\TPHandler">
+      <UniqueIdentifier>{05B2779A-91D3-57ED-BC82-949F50A9EF3B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\TaskScheduler">
+      <UniqueIdentifier>{9E1456B0-90DD-528E-BFA7-5B45A7932CF3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\TaskScheduler\Scheduler">
+      <UniqueIdentifier>{4BBACD2D-A53C-5C31-B337-6FC8A8A2DA5C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Roblox\Update">
+      <UniqueIdentifier>{D69355F8-4AA7-542C-A674-9084EB47D8D1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\Security">
+      <UniqueIdentifier>{F9F55097-6893-579E-9C0D-D192C945BCE1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src">
+      <UniqueIdentifier>{103BEC53-F7DB-536A-AA42-07A57F0A29B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies">
+      <UniqueIdentifier>{80D72696-7568-52D5-9095-0D96ADC2775F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\cpr">
+      <UniqueIdentifier>{4F6F597D-9687-5DF1-9FE7-7F1C60956192}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\cpr\lib">
+      <UniqueIdentifier>{7F57B536-8120-5B7D-9D0C-2061166BC5AF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\cryptopp">
+      <UniqueIdentifier>{372F1DB1-DCEE-5D46-856B-92B08593E706}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\cryptopp\lib">
+      <UniqueIdentifier>{1017368A-FCF0-5598-BBC5-855CF168BD3E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\curl">
+      <UniqueIdentifier>{1E144522-DB96-59F8-BE35-B30AC3DFC472}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\curl\lib">
+      <UniqueIdentifier>{8820ED9F-6259-5668-BC69-8A1D9BF0F02F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\zstd">
+      <UniqueIdentifier>{7F5EAD69-090B-5A7F-B96B-909A7AF9D0B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libraries\src\Dependencies\zstd\lib">
+      <UniqueIdentifier>{FB540558-B71C-5FD3-87AD-6CFBBF0E32B2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Communications\Coms.cpp">
+      <Filter>Source Files\src\Communications</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Allocator.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Ast.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Confusables.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Cst.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Lexer.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Location.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Parser.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\PrettyPrinter.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Ast\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Bytecode\src\BytecodeBuilder.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Bytecode\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Bytecode\src\BytecodeGraph.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Bytecode\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Bytecode\src\Sccp.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Bytecode\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Common\src\BytecodeWire.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Common\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Common\src\StringUtils.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Common\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Common\src\TimeTrace.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Common\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\BuiltinFolding.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\Builtins.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\Compiler.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\ConstantFolding.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\CostModel.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\TableShape.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\Types.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\ValueTracking.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\lcode.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lapi.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\laux.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbaselib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbitlib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbuffer.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbuflib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbuiltins.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lclass.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lclasslib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lcorolib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ldblib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ldebug.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ldo.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lfunc.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lgc.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lgcdebug.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\linit.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lintlib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lmathlib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lmem.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lnumprint.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lobject.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\loslib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lperf.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lstate.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lstring.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lstrlib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ltable.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ltablib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ltm.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ludata.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lutf8lib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lveclib.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvector.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvmexecute.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvmload.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvmutils.cpp">
+      <Filter>Source Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\auth.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\cookies.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\cprtypes.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\digest.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\error.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\multipart.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\parameters.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\payload.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\proxies.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\session.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\ssl_options.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\timeout.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\cpr\src\util.cpp">
+      <Filter>Source Files\src\Dependencies\cpr\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\addons\TextEditor.cpp">
+      <Filter>Source Files\src\Dependencies\imgui\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\backends\imgui_impl_dx11.cpp">
+      <Filter>Source Files\src\Dependencies\imgui\backends</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>Source Files\src\Dependencies\imgui\backends</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\imgui.cpp">
+      <Filter>Source Files\src\Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\imgui_demo.cpp">
+      <Filter>Source Files\src\Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\imgui_draw.cpp">
+      <Filter>Source Files\src\Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\imgui_tables.cpp">
+      <Filter>Source Files\src\Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\imgui\imgui_widgets.cpp">
+      <Filter>Source Files\src\Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\lz4\lz4.c">
+      <Filter>Source Files\src\Dependencies\lz4</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\lz4\lz4file.c">
+      <Filter>Source Files\src\Dependencies\lz4</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\lz4\lz4frame.c">
+      <Filter>Source Files\src\Dependencies\lz4</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Dependencies\lz4\lz4hc.c">
+      <Filter>Source Files\src\Dependencies\lz4</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Logging\Logger.cpp">
+      <Filter>Source Files\src\Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Roblox\Environment\Environment.cpp">
+      <Filter>Source Files\src\Roblox\Environment</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Roblox\Execution\Execution.cpp">
+      <Filter>Source Files\src\Roblox\Execution</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Roblox\Execution\Yielding\Yielding.cpp">
+      <Filter>Source Files\src\Roblox\Execution\Yielding</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Roblox\TaskScheduler\TaskScheduler.cpp">
+      <Filter>Source Files\src\Roblox\TaskScheduler</Filter>
+    </ClCompile>
+    <ClInclude Include="src\Common\Paths.hpp">
+      <Filter>Header Files\src\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Communications\Coms.hpp">
+      <Filter>Header Files\src\Communications</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Allocator.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Ast.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Confusables.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Cst.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Lexer.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Location.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\ParseOptions.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\ParseResult.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Parser.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\PrettyPrinter.h">
+      <Filter>Header Files\src\Dependencies\Luau\Ast\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeBuilder.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeCallInliner.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeGraph.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeOps.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeValidation.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\Sccp.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\src\BytecodeGraphParser.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\src\BytecodeGraphSerializer.h">
+      <Filter>Header Files\src\Dependencies\Luau\Bytecode\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\Bytecode.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\BytecodeUtils.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\BytecodeWire.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\Common.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\DenseHash.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\DenseHash2.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\ExperimentalFlags.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\HashUtil.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\InsertionOrderedMap.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\ScopedSeenSet.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\SmallVector.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\StringUtils.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\TimeTrace.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\Variant.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\VecDeque.h">
+      <Filter>Header Files\src\Dependencies\Luau\Common\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\include\Luau\Compiler.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\include\Luau</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\include\luacode.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\BuiltinFolding.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\Builtins.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\ConstantFolding.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\CostModel.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\TableShape.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\Types.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\Utils.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\ValueTracking.h">
+      <Filter>Header Files\src\Dependencies\Luau\Compiler\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\include\lua.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\include\luaconf.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\include\lualib.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lapi.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lbuffer.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lbuiltins.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lbytecode.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lclass.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lcommon.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ldebug.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ldo.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lfunc.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lgc.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lmem.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lnumutils.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lobject.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lstate.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lstring.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ltable.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ltm.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ludata.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lvector.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lvm.h">
+      <Filter>Header Files\src\Dependencies\Luau\VM\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\HttpStatus.hpp">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\api.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\auth.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\body.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\cookies.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\cpr.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\cprtypes.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\curlholder.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\defines.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\digest.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\error.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\low_speed.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\max_redirects.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\multipart.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\parameters.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\payload.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\proxies.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\response.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\session.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\ssl_options.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\timeout.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\util.h">
+      <Filter>Header Files\src\Dependencies\cpr\include\cpr</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\3way.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\adler32.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\adv_simd.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\aes.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\aes_armv4.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\algebra.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\algparam.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\allocate.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\arc4.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\argnames.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\aria.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\arm_simd.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\asn.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\authenc.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\base32.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\base64.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\basecode.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\blake2.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\blowfish.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\blumshub.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\camellia.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\cast.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\cbcmac.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ccm.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\chacha.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\chachapoly.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\cham.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\channels.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\cmac.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_align.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_asm.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_cpu.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_cxx.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_dll.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_int.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_misc.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_ns.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_os.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\config_ver.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\cpu.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\crc.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\cryptlib.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\darn.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\default.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\des.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\dh.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\dh2.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\dll.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\dmac.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\donna.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\donna_32.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\donna_64.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\donna_sse.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\drbg.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\dsa.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\eax.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ec2n.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\eccrypto.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ecp.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ecpoint.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\elgamal.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\emsa2.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\eprecomp.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\esign.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\fhmqv.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\files.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\filters.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\fips140.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\fltrimpl.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\gcm.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\gf256.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\gf2_32.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\gf2n.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\gfpcrypt.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\gost.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\gzip.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hashfwd.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hc128.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hc256.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hex.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hight.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hkdf.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hmac.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hmqv.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\hrtimer.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ida.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\idea.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\integer.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\iterhash.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\kalyna.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\keccak.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\lea.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\lsh.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\lubyrack.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\luc.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\mars.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\md2.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\md4.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\md5.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\mdc.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\mersenne.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\misc.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\modarith.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\modes.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\modexppc.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\mqueue.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\mqv.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\naclite.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\nbtheory.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\nr.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\oaep.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\oids.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\osrng.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ossig.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\padlkrng.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\panama.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\pch.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\pkcspad.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\poly1305.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\polynomi.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ppc_simd.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\pssr.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\pubkey.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\pwdbased.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\queue.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rabbit.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rabin.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\randpool.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rc2.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rc5.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rc6.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rdrand.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rijndael.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ripemd.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rng.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rsa.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\rw.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\safer.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\salsa.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\scrypt.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\seal.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\secblock.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\secblockfwd.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\seckey.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\seed.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\serpent.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\serpentp.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sha.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sha1_armv4.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sha256_armv4.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sha3.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sha512_armv4.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\shacal2.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\shake.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\shark.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\simeck.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\simon.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\simple.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\siphash.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\skipjack.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sm3.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sm4.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\smartptr.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\sosemanuk.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\speck.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\square.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\stdcpp.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\strciphr.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\tea.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\threefish.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\tiger.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\trap.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\trunhash.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\ttmac.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\tweetnacl.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\twofish.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\vmac.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\wake.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\whrlpool.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\words.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\xed25519.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\xtr.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\xtrcrypt.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\xts.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\zdeflate.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\zinflate.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\cryptopp\include\cryptopp\zlib.h">
+      <Filter>Header Files\src\Dependencies\cryptopp\include\cryptopp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\curl.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\curlver.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\easy.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\header.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\mprintf.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\multi.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\options.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\stdcheaders.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\system.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\typecheck-gcc.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\urlapi.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\curl\include\curl\websockets.h">
+      <Filter>Header Files\src\Dependencies\curl\include\curl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\addons\IconsFontAwesome6.h">
+      <Filter>Header Files\src\Dependencies\imgui\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\addons\TextEditor.h">
+      <Filter>Header Files\src\Dependencies\imgui\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\addons\imgui_notify.h">
+      <Filter>Header Files\src\Dependencies\imgui\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\backends\imgui_impl_dx11.h">
+      <Filter>Header Files\src\Dependencies\imgui\backends</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\backends\imgui_impl_win32.h">
+      <Filter>Header Files\src\Dependencies\imgui\backends</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\imconfig.h">
+      <Filter>Header Files\src\Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\imgui.h">
+      <Filter>Header Files\src\Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\imgui_internal.h">
+      <Filter>Header Files\src\Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\imstb_rectpack.h">
+      <Filter>Header Files\src\Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\imstb_textedit.h">
+      <Filter>Header Files\src\Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\imgui\imstb_truetype.h">
+      <Filter>Header Files\src\Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\lz4\lz4.h">
+      <Filter>Header Files\src\Dependencies\lz4</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\lz4\lz4file.h">
+      <Filter>Header Files\src\Dependencies\lz4</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\lz4\lz4frame.h">
+      <Filter>Header Files\src\Dependencies\lz4</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\lz4\lz4frame_static.h">
+      <Filter>Header Files\src\Dependencies\lz4</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\lz4\lz4hc.h">
+      <Filter>Header Files\src\Dependencies\lz4</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\nlohmann\json.hpp">
+      <Filter>Header Files\src\Dependencies\nlohmann</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\zstd\include\zstd\xxhash.h">
+      <Filter>Header Files\src\Dependencies\zstd\include\zstd</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Dependencies\zstd\include\zstd\zstd.h">
+      <Filter>Header Files\src\Dependencies\zstd\include\zstd</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Logging\Logger.hpp">
+      <Filter>Header Files\src\Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Environment.hpp">
+      <Filter>Header Files\src\Roblox\Environment</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Cache.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Closure.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Console.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Crypt.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Debug.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\FileSystem.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Input.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Instance.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Metatable.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Misc.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\Script.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\WebSocket.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Environment\Libs\http.hpp">
+      <Filter>Header Files\src\Roblox\Environment\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Execution\Execution.hpp">
+      <Filter>Header Files\src\Roblox\Execution</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Execution\Yielding\Yielding.hpp">
+      <Filter>Header Files\src\Roblox\Execution\Yielding</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Globale.hpp">
+      <Filter>Header Files\src\Roblox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Include.hpp">
+      <Filter>Header Files\src\Roblox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\TPHandler\TPHandler.hpp">
+      <Filter>Header Files\src\Roblox\TPHandler</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\TaskScheduler\Scheduler\Scheduler.hpp">
+      <Filter>Header Files\src\Roblox\TaskScheduler\Scheduler</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\TaskScheduler\TaskScheduler.hpp">
+      <Filter>Header Files\src\Roblox\TaskScheduler</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Update\Encryption.hpp">
+      <Filter>Header Files\src\Roblox\Update</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Update\LuaVM.hpp">
+      <Filter>Header Files\src\Roblox\Update</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Roblox\Update\Update.hpp">
+      <Filter>Header Files\src\Roblox\Update</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Security\Xorstr.hpp">
+      <Filter>Header Files\src\Security</Filter>
+    </ClInclude>
+    <Library Include="src\Dependencies\cpr\lib\cpr.lib">
+      <Filter>Libraries\src\Dependencies\cpr\lib</Filter>
+    </Library>
+    <Library Include="src\Dependencies\cryptopp\lib\cryptopp.lib">
+      <Filter>Libraries\src\Dependencies\cryptopp\lib</Filter>
+    </Library>
+    <Library Include="src\Dependencies\cryptopp\lib\cryptopp_d.lib">
+      <Filter>Libraries\src\Dependencies\cryptopp\lib</Filter>
+    </Library>
+    <Library Include="src\Dependencies\curl\lib\libcurl_release.lib">
+      <Filter>Libraries\src\Dependencies\curl\lib</Filter>
+    </Library>
+    <Library Include="src\Dependencies\zstd\lib\zstd_static.lib">
+      <Filter>Libraries\src\Dependencies\zstd\lib</Filter>
+    </Library>
+  </ItemGroup>
+</Project>

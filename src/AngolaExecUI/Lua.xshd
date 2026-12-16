@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<SyntaxDefinition name="Lua" xmlns="http://icsharpcode.net/sharpdevelop/syntaxdefinition/2008">
+  <Color name="Comment" foreground="#5FA36A" />
+  <Color name="String" foreground="#CE9178" />
+  <Color name="Number" foreground="#B5CEA8" />
+  <Color name="Keyword" foreground="#C586C0" />
+  <Color name="Builtin" foreground="#DCDCAA" />
+  <Color name="Operator" foreground="#9AA0A6" />
+
+  <RuleSet>
+    <Span color="Comment" multiline="true" start="--[" end="]]" />
+    <Rule color="Comment" regExp="--[^\r\n]*" />
+    <Span color="String" start="&quot;" end="&quot;" />
+    <Span color="String" start="'" end="'" />
+    <Rule color="Keyword" regExp="\b(local|function|end|if|then|else|elseif|for|while|do|return|nil|true|false|and|or|not|repeat|until|break|in)\b" />
+    <Rule color="Builtin" regExp="\b(print|pairs|ipairs|type|tostring|tonumber|require|pcall|xpcall|table|string|math|os|io|coroutine|select|setmetatable|getmetatable|error|assert|next|unpack|rawget|rawset|typeof|wait|spawn|task|game|workspace|Instance|Vector3|CFrame|Color3|Enum)\b" />
+    <Rule color="Number" regExp="\b\d+(\.\d+)?([eE][+-]?\d+)?\b" />
+    <Rule color="Operator" regExp="[+\-*/%^#=~&lt;&gt;{}()\[\];:,.]" />
+  </RuleSet>
+</SyntaxDefinition>

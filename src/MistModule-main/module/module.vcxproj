@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ed5a1b73-e1cc-4916-a73c-8cbde0dcabfc}</ProjectGuid>
+    <RootNamespace>Module</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>NotSet</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetName>Module</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;MODULE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;MODULE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;MODULE_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir)src\Dependencies\Luau\VM\src;$(ProjectDir)src\Dependencies\Luau\VM\include;$(ProjectDir)src\Dependencies\Luau\Compiler\include;$(ProjectDir)src\Dependencies\Luau\Common\include;$(ProjectDir)src\Dependencies\Luau\Bytecode\include;$(ProjectDir)src\Dependencies\Luau\Ast\include;$(ProjectDir)src\Dependencies\cpr\include;$(ProjectDir)src\Roblox\;$(ProjectDir);$(ProjectDir)src\Dependencies\;$(ProjectDir)src\Dependencies\zstd\include;$(ProjectDir)src\Dependencies\imgui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>cpr.lib;libcurl_release.lib;Ws2_32.lib;Wldap32.lib;Normaliz.lib;Crypt32.lib;zstd_static.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)src\Dependencies\curl\lib;$(ProjectDir)src\Dependencies\cpr\lib;$(ProjectDir)src\Dependencies\zstd\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;MODULE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <AdditionalIncludeDirectories>$(ProjectDir)src\Dependencies\Luau\VM\src;$(ProjectDir)src\Dependencies\Luau\VM\include;$(ProjectDir)src\Dependencies\Luau\Compiler\include;$(ProjectDir)src\Dependencies\Luau\Common\include;$(ProjectDir)src\Dependencies\Luau\Bytecode\include;$(ProjectDir)src\Dependencies\Luau\Ast\include;$(ProjectDir)src\Dependencies\cpr\include;$(ProjectDir)src\Roblox\;$(ProjectDir);$(ProjectDir)src\Dependencies\;$(ProjectDir)src\Dependencies\zstd\include;$(ProjectDir)src\Dependencies\imgui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>cpr.lib;libcurl_release.lib;Ws2_32.lib;Wldap32.lib;Normaliz.lib;Crypt32.lib;zstd_static.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)src\Dependencies\curl\lib;$(ProjectDir)src\Dependencies\cpr\lib;$(ProjectDir)src\Dependencies\zstd\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="src\Communications\Coms.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Allocator.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Ast.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Confusables.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Cst.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Lexer.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Location.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\Parser.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Ast\src\PrettyPrinter.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Bytecode\src\BytecodeBuilder.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Bytecode\src\BytecodeGraph.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Bytecode\src\Sccp.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Common\src\BytecodeWire.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Common\src\StringUtils.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Common\src\TimeTrace.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\BuiltinFolding.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\Builtins.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\Compiler.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\ConstantFolding.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\CostModel.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\TableShape.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\Types.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\ValueTracking.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\Compiler\src\lcode.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lapi.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\laux.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbaselib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbitlib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbuffer.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbuflib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lbuiltins.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lclass.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lclasslib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lcorolib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ldblib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ldebug.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ldo.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lfunc.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lgc.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lgcdebug.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\linit.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lintlib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lmathlib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lmem.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lnumprint.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lobject.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\loslib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lperf.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lstate.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lstring.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lstrlib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ltable.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ltablib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ltm.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\ludata.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lutf8lib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lveclib.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvector.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvmexecute.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvmload.cpp" />
+    <ClCompile Include="src\Dependencies\Luau\VM\src\lvmutils.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\auth.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\cookies.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\cprtypes.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\digest.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\error.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\multipart.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\parameters.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\payload.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\proxies.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\session.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\ssl_options.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\timeout.cpp" />
+    <ClCompile Include="src\Dependencies\cpr\src\util.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\addons\TextEditor.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\backends\imgui_impl_dx11.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\backends\imgui_impl_win32.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\imgui.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\imgui_demo.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\imgui_draw.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\imgui_tables.cpp" />
+    <ClCompile Include="src\Dependencies\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="src\Dependencies\lz4\lz4.c" />
+    <ClCompile Include="src\Dependencies\lz4\lz4file.c" />
+    <ClCompile Include="src\Dependencies\lz4\lz4frame.c" />
+    <ClCompile Include="src\Dependencies\lz4\lz4hc.c" />
+    <ClCompile Include="src\Logging\Logger.cpp" />
+    <ClCompile Include="src\Roblox\Environment\Environment.cpp" />
+    <ClCompile Include="src\Roblox\Execution\Execution.cpp" />
+    <ClCompile Include="src\Roblox\Execution\Yielding\Yielding.cpp" />
+    <ClCompile Include="src\Roblox\TaskScheduler\TaskScheduler.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Common\Paths.hpp" />
+    <ClInclude Include="src\Communications\Coms.hpp" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Allocator.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Ast.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Confusables.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Cst.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Lexer.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Location.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\ParseOptions.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\ParseResult.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\Parser.h" />
+    <ClInclude Include="src\Dependencies\Luau\Ast\include\Luau\PrettyPrinter.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeBuilder.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeCallInliner.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeGraph.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeOps.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\BytecodeValidation.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\include\Luau\Sccp.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\src\BytecodeGraphParser.h" />
+    <ClInclude Include="src\Dependencies\Luau\Bytecode\src\BytecodeGraphSerializer.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\Bytecode.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\BytecodeUtils.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\BytecodeWire.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\Common.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\DenseHash.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\DenseHash2.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\ExperimentalFlags.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\HashUtil.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\InsertionOrderedMap.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\ScopedSeenSet.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\SmallVector.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\StringUtils.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\TimeTrace.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\Variant.h" />
+    <ClInclude Include="src\Dependencies\Luau\Common\include\Luau\VecDeque.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\include\Luau\Compiler.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\include\luacode.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\BuiltinFolding.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\Builtins.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\ConstantFolding.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\CostModel.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\TableShape.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\Types.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\Utils.h" />
+    <ClInclude Include="src\Dependencies\Luau\Compiler\src\ValueTracking.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\include\lua.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\include\luaconf.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\include\lualib.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lapi.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lbuffer.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lbuiltins.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lbytecode.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lclass.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lcommon.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ldebug.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ldo.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lfunc.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lgc.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lmem.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lnumutils.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lobject.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lstate.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lstring.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ltable.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ltm.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\ludata.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lvector.h" />
+    <ClInclude Include="src\Dependencies\Luau\VM\src\lvm.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\HttpStatus.hpp" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\api.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\auth.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\body.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\cookies.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\cpr.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\cprtypes.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\curlholder.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\defines.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\digest.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\error.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\low_speed.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\max_redirects.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\multipart.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\parameters.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\payload.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\proxies.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\response.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\session.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\ssl_options.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\timeout.h" />
+    <ClInclude Include="src\Dependencies\cpr\include\cpr\util.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\curl.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\curlver.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\easy.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\header.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\mprintf.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\multi.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\options.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\stdcheaders.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\system.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\typecheck-gcc.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\urlapi.h" />
+    <ClInclude Include="src\Dependencies\curl\include\curl\websockets.h" />
+    <ClInclude Include="src\Dependencies\imgui\addons\IconsFontAwesome6.h" />
+    <ClInclude Include="src\Dependencies\imgui\addons\TextEditor.h" />
+    <ClInclude Include="src\Dependencies\imgui\addons\imgui_notify.h" />
+    <ClInclude Include="src\Dependencies\imgui\backends\imgui_impl_dx11.h" />
+    <ClInclude Include="src\Dependencies\imgui\backends\imgui_impl_win32.h" />
+    <ClInclude Include="src\Dependencies\imgui\imconfig.h" />
+    <ClInclude Include="src\Dependencies\imgui\imgui.h" />
+    <ClInclude Include="src\Dependencies\imgui\imgui_internal.h" />
+    <ClInclude Include="src\Dependencies\imgui\imstb_rectpack.h" />
+    <ClInclude Include="src\Dependencies\imgui\imstb_textedit.h" />
+    <ClInclude Include="src\Dependencies\imgui\imstb_truetype.h" />
+    <ClInclude Include="src\Dependencies\lz4\lz4.h" />
+    <ClInclude Include="src\Dependencies\lz4\lz4file.h" />
+    <ClInclude Include="src\Dependencies\lz4\lz4frame.h" />
+    <ClInclude Include="src\Dependencies\lz4\lz4frame_static.h" />
+    <ClInclude Include="src\Dependencies\lz4\lz4hc.h" />
+    <ClInclude Include="src\Dependencies\nlohmann\json.hpp" />
+    <ClInclude Include="src\Dependencies\zstd\include\zstd\xxhash.h" />
+    <ClInclude Include="src\Dependencies\zstd\include\zstd\zstd.h" />
+    <ClInclude Include="src\Logging\Logger.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Environment.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Cache.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Closure.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Console.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Crypt.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Debug.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\FileSystem.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Input.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Instance.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Metatable.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Misc.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\Script.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\WebSocket.hpp" />
+    <ClInclude Include="src\Roblox\Environment\Libs\http.hpp" />
+    <ClInclude Include="src\Roblox\Execution\Execution.hpp" />
+    <ClInclude Include="src\Roblox\Execution\Yielding\Yielding.hpp" />
+    <ClInclude Include="src\Roblox\Globale.hpp" />
+    <ClInclude Include="src\Roblox\Include.hpp" />
+    <ClInclude Include="src\Roblox\TPHandler\TPHandler.hpp" />
+    <ClInclude Include="src\Roblox\TaskScheduler\Scheduler\Scheduler.hpp" />
+    <ClInclude Include="src\Roblox\TaskScheduler\TaskScheduler.hpp" />
+    <ClInclude Include="src\Roblox\Update\Encryption.hpp" />
+    <ClInclude Include="src\Roblox\Update\LuaVM.hpp" />
+    <ClInclude Include="src\Roblox\Update\Update.hpp" />
+    <ClInclude Include="src\Security\Xorstr.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="src\Dependencies\cpr\lib\cpr.lib" />
+    <Library Include="src\Dependencies\curl\lib\libcurl_release.lib" />
+    <Library Include="src\Dependencies\zstd\lib\zstd_static.lib" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
